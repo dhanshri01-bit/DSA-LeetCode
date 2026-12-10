@@ -3,7 +3,7 @@ public:
     vector<int> twoSum(vector<int>& nums, int target) {
          
          vector<int>ans;
-         int i, sum, n, top, bot;
+         int i, sum, n, top, bot,flag;
          n = nums.size();
          vector<pair<int , int>> values;
          for(i = 0; i < n; i++)
@@ -14,15 +14,16 @@ public:
 
         top = 0;
         bot = n - 1;
+        flag = 1;
 
-        while(top <= bot)
+        while( (top <= bot) && (flag == 1))
         {
             if(values[top].first +values[bot].first == target)
             {
                 ans.push_back(values[top].second);
                 ans.push_back(values[bot].second);
 
-                break;
+                flag = 0;
             }
             if(values[top].first + values[bot].first  > target)
             {
