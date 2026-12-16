@@ -1,9 +1,8 @@
 class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
-         
-         
-         int i, sum, n, top, bot,flag;
+        
+         int i, sum,n;
          n = nums.size();
         
          unordered_map<int , int> map_set;
@@ -16,13 +15,12 @@ public:
          for(i = 0; i < n; i++)
          {
             sum = target - nums[i];
-            if( map_set.find(sum) != map_set.end() && map_set[sum] != i  )
+            if( map_set.find(sum) != 0 && map_set[sum] != i  )
             {            
                 return {i , map_set[sum]};
             }
          }
      
          return {};
-
     }
 };
