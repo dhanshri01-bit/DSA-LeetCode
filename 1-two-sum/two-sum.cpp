@@ -15,7 +15,7 @@ public:
          for(i = 0; i < n; i++)
          {
             sum = target - nums[i];
-            if( map_set.count(sum) != 0&1 && map_set[sum] != i  )
+            if( map_set.count(sum) == 1 && map_set[sum] != i  )
             {            
                 return {i , map_set[sum]};
             }
