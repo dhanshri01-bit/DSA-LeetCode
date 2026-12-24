@@ -5,7 +5,7 @@ public:
         int i, n;
         n = strs.size();
         vector<vector<string>> ans;
-        map<string,vector<string>> mp;
+        unordered_map<string,vector<string>> mp;
 
         for(i = 0; i < n; i++)
         {
